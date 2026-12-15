@@ -19,6 +19,6 @@
   "devDependencies": {
     "@axe-core/playwright": "4.13.0",
     "@playwright/test": "1.63.0",
-    "fflate": "0.8.3"
+    "fflate": "0.8.4"
   }
 }
